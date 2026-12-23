@@ -1,0 +1,167 @@
+[
+ {
+  "id": "pioneer",
+  "name": "Alpine Pioneer",
+  "era": "1898",
+  "kind": "Vapor clásico",
+  "rarity": "Habitual",
+  "speed": 45,
+  "cars": "ténder y 3 coches burdeos",
+  "from": 0,
+  "weight": "c => 3"
+ },
+ {
+  "id": "christmas",
+  "name": "Christmas Express",
+  "era": "1924",
+  "kind": "Especial navideño",
+  "rarity": "De temporada",
+  "speed": 50,
+  "cars": "ténder con leña y 3 coches",
+  "from": 0,
+  "weight": "c => (c.md >= 1201 || c.md <= 106 ? 3.4 : 0)"
+ },
+ {
+  "id": "emerald",
+  "name": "Emerald Line",
+  "era": "1921",
+  "kind": "Eléctrico de montaña",
+  "rarity": "Habitual",
+  "speed": 65,
+  "cars": "3 coches verde y crema",
+  "from": 15,
+  "weight": "c => 3"
+ },
+ {
+  "id": "snow",
+  "name": "Snow Guardian",
+  "era": "1936",
+  "kind": "Quitanieves",
+  "rarity": "Con nieve",
+  "speed": 35,
+  "cars": "cuña doble y locomotora de empuje",
+  "from": 20,
+  "weight": "c => (c.white ? 5 : c.season === \"winter\" ? .35 : 0)"
+ },
+ {
+  "id": "glacier",
+  "name": "Glacier Line",
+  "era": "1982",
+  "kind": "Panorámico",
+  "rarity": "Habitual",
+  "speed": 70,
+  "cars": "3 coches de cristal",
+  "from": 30,
+  "weight": "c => (c.h > 8 && c.h < 19 ? 3 : .3)"
+ },
+ {
+  "id": "mail",
+  "name": "Mountain Mail",
+  "era": "1952",
+  "kind": "Correo de montaña",
+  "rarity": "Habitual",
+  "speed": 60,
+  "cars": "2 furgones y 1 coche",
+  "from": 45,
+  "weight": "c => (c.h > 5 && c.h < 11 ? 3 : 1)"
+ },
+ {
+  "id": "twilight",
+  "name": "Twilight Express",
+  "era": "1961",
+  "kind": "Servicio nocturno",
+  "rarity": "Ocasional",
+  "speed": 75,
+  "cars": "3 coches ciruela y azul",
+  "from": 60,
+  "weight": "c => (c.h > 19 || c.h < 6 ? 3 : .1)"
+ },
+ {
+  "id": "copper",
+  "name": "Copper Heritage",
+  "era": "1879",
+  "kind": "Histórica",
+  "rarity": "Ocasional",
+  "speed": 30,
+  "cars": "ténder y 3 coches de madera",
+  "from": 75,
+  "weight": "c => (c.h > 9 && c.h < 18 ? 1.3 : .2)"
+ },
+ {
+  "id": "lakeside",
+  "name": "Lakeside Local",
+  "era": "1934",
+  "kind": "Tren de cercanías",
+  "rarity": "Habitual",
+  "speed": 55,
+  "cars": "2 coches crema y turquesa",
+  "from": 90,
+  "weight": "c => (c.h > 5 && c.h < 23 ? 2.6 : .5)"
+ },
+ {
+  "id": "rack",
+  "name": "Summit Rack",
+  "era": "1909",
+  "kind": "Cremallera",
+  "rarity": "Habitual",
+  "speed": 14,
+  "cars": "automotor único",
+  "from": 90,
+  "weight": "c => 0"
+ },
+ {
+  "id": "royal",
+  "name": "Royal Alpine",
+  "era": "1912",
+  "kind": "Nocturno de lujo",
+  "rarity": "Raro",
+  "speed": 60,
+  "cars": "ténder y 3 coches azul y oro",
+  "from": 120,
+  "weight": "c => (c.h > 20 || c.h < 5 ? 1.5 : .12)"
+ },
+ {
+  "id": "granite",
+  "name": "Granite Freight",
+  "era": "1974",
+  "kind": "Mercancías",
+  "rarity": "Habitual",
+  "speed": 50,
+  "cars": "2 cisternas, tolva y furgón",
+  "from": 150,
+  "weight": "c => (c.h < 7 || c.h > 18 ? 2 : .8)"
+ },
+ {
+  "id": "timber",
+  "name": "Timber Runner",
+  "era": "1916",
+  "kind": "Mercancías forestales",
+  "rarity": "Habitual",
+  "speed": 40,
+  "cars": "ténder, troncos, tolva y furgón",
+  "from": 180,
+  "weight": "c => (c.h > 6 && c.h < 17 ? 1.8 : .5)"
+ },
+ {
+  "id": "arrow",
+  "name": "Silver Arrow",
+  "era": "2019",
+  "kind": "Tren moderno",
+  "rarity": "Habitual",
+  "speed": 90,
+  "cars": "3 coches plateados",
+  "from": 240,
+  "weight": "c => 1.8"
+ },
+ {
+  "id": "golden",
+  "name": "Golden Legend",
+  "era": "1900",
+  "kind": "Locomotora legendaria",
+  "rarity": "Legendario",
+  "speed": 45,
+  "cars": "ténder y 3 coches burdeos y oro",
+  "from": 365,
+  "weight": "c => (c.party ? 60 : .07)"
+ }
+]

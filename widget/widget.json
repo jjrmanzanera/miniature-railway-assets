@@ -1,0 +1,32 @@
+{"skill": "3d5867d2.8196a38c", "harness": "1.1", 
+ "name": "Miniature Railway",
+ "prompt": "Miniature Railway, The Alpine Valley: a purely visual large Home Screen widget with no text, bars, coins or counters. One permanent alpine valley as a luxury cozy 3D miniature that fills the widget (village, Emerald Lake, waterfall, castle, stone viaduct, summit station, depot, forest, hidden valley), always the same map and camera. Trains run on real curves by the absolute clock, with cars that follow the track, tunnels, stops and distance between them; 15 trains to discover. The valley grows by itself with its real age (days 7, 15, 30, 45, 60, 90, 120, 180, 270, 365 and after), has the four seasons, thaw and first snow, animals and people, and rare events drawn from a fixed seed, never at a refresh. Real weather, sunrise and sunset of Zermatt (Open-Meteo, 46.02 N 7.75 E). The birth date never changes. Not opening it costs nothing. A tap moves the camera, a tap on the peaks opens the album with the collection, data and credits. If the weather or the site fails it keeps the last good state, with no error text. No AI calls, no location, no cost.",
+ "look": {
+  "level": 4,
+  "style": "Rendered valley",
+  "idea": "The railway valley as it is right now",
+  "hero": "the train in the rendered alpine valley",
+  "archetype": "picture",
+  "palette": "forest and sage green, alpine turquoise, slate blue, ivory, warm stone, railway burgundy, copper, warm gold at night",
+  "type": "default"
+ },
+ "hosts": [
+  "cdn.jsdelivr.net",
+  "api.open-meteo.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 15
+  }
+ ]
+}

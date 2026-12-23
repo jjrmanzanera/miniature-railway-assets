@@ -1,0 +1,12 @@
+{
+ "sets": {
+  "winter": "6c36e8a6746259833bebc29249ee012e3285bea7",
+  "thaw": "e3fc52f33603c48564bf7b0cb757d9c5bd497f88",
+  "spring": "e3fc52f33603c48564bf7b0cb757d9c5bd497f88",
+  "summer": "47639764a58cb73c1e1b012cc930f888c65bc277",
+  "autumn": "47639764a58cb73c1e1b012cc930f888c65bc277",
+  "late": "47639764a58cb73c1e1b012cc930f888c65bc277",
+  "sprites": "c55f73de69e750768a2298734654876cc23a1138"
+ },
+ "album": "https://claude.ai/artifact/HuQqCs8EhLc1CyvqWxJ3a6"
+}

@@ -1,0 +1,1 @@
+const fs=require("fs");module.exports=(new Function(fs.readFileSync(__dirname+"/../widget/engine.js","utf8")+";return {worldAt,WORLD,localOf,ageAt,sunAt,TRAINS,STAGES,SETS,LINE_Y,eventsAt,CUT,weatherAt,LAP}"))();

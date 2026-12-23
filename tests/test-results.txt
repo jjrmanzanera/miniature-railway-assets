@@ -1,0 +1,20 @@
+ok  the same moment always gives the same valley
+ok  3 years, 121293 moments  smallest gap between two trains: 26.2 units; two trains 45 %
+ok  all 15 trains run  christmas:1 pioneer:1 emerald:15 snow:20 glacier:30 mail:45 twilight:60 copper:75 lakeside:90 rack:90 royal:121 granite:150 timber:180 arrow:240 golden:365
+ok  events seen  navidad aniversario nochevieja mercado obras primavera castillo solsticio fiesta otono
+ok  life seen  xtree 10.0%, travellers 26.0%, deer 6.3%, walkers 10.3%, cart 7.6%, birdshigh 4.0%, deerhigh 4.3%, ibex 13.5%, birds 5.0%, fox 13.7%, snowman 15.3%, square 6.2%, balloon2 0.6%, balloon 0.9%, scaffold 5.4%, cows 15.5%, sail 2.1%, cyclist 4.0%, hikers 2.5%, swans 15.6%, rowboat 1.8%, castlelights 6.3%, steamer 7.2%
+ok  1899 different files asked for, all in the repository
+ok  days 1, 7, 30, 90, 180, 365 and 730 show their stage
+ok  height of the sun against an independent ephemeris, worst error 0.013°
+ok  network up: real snow shows
+no reply 0
+no reply 1
+ok  network down on the first day: climate of the season, no error
+no reply 0
+no reply 1
+ok  old forecast: kept, fades, and is dropped after 48 h
+ok  the real source comes back by itself
+ok  empty, wrong and old states mend themselves, birth date unchanged
+ok  700 days without opening it: nothing lost, all grown
+ok  5 cameras, back to the panorama by tap and by itself after 8 minutes
+ok  all sizes draw
